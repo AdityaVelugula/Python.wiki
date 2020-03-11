@@ -164,5 +164,9 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 ### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/8opt.png)
 
+## CONCLUSION
 
+We figured out how to apply profound learning ideas and calculations to draw lovely experiences from information and anticipate the yield. By playing out all the assignments we got hands on understanding on Python and Machine learning ideas.
+
+## Video
 
