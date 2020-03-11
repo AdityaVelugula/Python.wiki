@@ -93,3 +93,16 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt3.png)
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt4.png)
 
+### 5.Classification algorithms Naïve Bayes, SVM and KNN on any dataset.
+
+* In order to predict the income that exceeds $50K/yr ,we have taken the adult dataset (https://archive.ics.uci.edu/ml/datasets/Adult.) 
+* Retrieved the variables (training features)
+* Ensured to handle the missing values. In the dataset we found 0 missing values.
+* The data is divided into Test and Training data.
+* Trained the model by applying three classification methods ('Naive Bayes', SVM and KNN) and find the score by passing the test data to trained model
+* KNN .74 is the KNN score.
+* 1 is the SVM score.
+* .76 is the Naïve bayes score.
+
+### Input Snapshot
+
