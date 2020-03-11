@@ -26,26 +26,36 @@ Our goal is to utilize a few ideas of Python, for example, Dictionaries, Lists, 
 
 ## TASKS
 
-### 1.Collection of integers that might contain duplicates, nums, return all possible subsets.
-         Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
-     * Dynamic data – Input the string 
-     * Use 'findLongestSubstring' function.
-     * This checks the length of string.
-     * Perform the checks with all the subsequent words and display the final output(If there is a repetitive word, add it to the list). 
-
+### 1.Collection of integers that might contain duplicates,nums,return all possible subsets.
+Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
+* Dynamic data – Input the string 
+* Use 'findLongestSubstring' function.
+* This checks the length of string.
+* Perform the checks with all the subsequent words and display the final output
+       (If there is a repetitive word, add it to the list). 
 
 ### Input snapshot
 ![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/1inpt.png)
-
 ### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/1opt.png)
 
-### 2. Two dictionaries needs to be concatenated. 
+### 2. Two dictionaries needs to be concatenated and sort the concatenated dictionary. 
 * The data is directly given in the code. 
 * Dictionaries come into picture here. 
 * Store the values into a dictionary 
 * Concatenate and display the output.
-### Input snapshot:
+
+### Input snapshot
 [https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2inpt.png](Task Input Code)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2opt.png)
+
+### 3.Write a python program to create following management systems
+### Airline Booking Reservation System
+* Created following classes: flight, employee, passenger, baggage, fare and ticket.
+* Passenger class will take input from user through console.
+* Baggage class will act as the parent class for Fare class to calculate cost of ticket.
+* Cost is fixed if purchasing at counter and varies if buying it online using random function.
+* Using multiple inheritance concept ticket class will inherit properties of both Passenger and Fare class will calculate final cost for passenger's ticket.
 
 
