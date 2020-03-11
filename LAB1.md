@@ -3,7 +3,7 @@
 ## Team 5
 * Chakradhar Chinnam     - 03
 * Venkata Sivaram Pabolu - 17
-* Aditya Velugula        - 38
+* Aditya Velugula        - 28
 
 ## INTRODUCTION
 In this report we will apply some basic concepts of Python and machine learning algorithms to solve some problems.
@@ -66,4 +66,14 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 
 ### Library Management System
 
+* Created various classes for Student, Library, Faculty.
+* Initialised and validated the user information. 
+* Post validation, display the options to redirect the functionality of the library.
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3input1.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3input2.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3input3.png)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3output.png)
 
