@@ -26,10 +26,26 @@ Our goal is to utilize a few ideas of Python, for example, Dictionaries, Lists, 
 
 ## TASKS
 
-1. ---------------
+### 1.Collection of integers that might contain duplicates, nums, return all possible subsets.
+         Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
+     * Dynamic data – Input the string 
+     * Use 'findLongestSubstring' function.
+     * This checks the length of string.
+     * Perform the checks with all the subsequent words and display the final output(If there is a repetitive word, add it to the list). 
 
-## Input snapshot
+
+### Input snapshot
 ![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/1inpt.png)
 
-## Output snapshot
+### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/1opt.png)
+
+### 2. Two dictionaries needs to be concatenated. 
+* The data is directly given in the code. 
+* Dictionaries come into picture here. 
+* Store the values into a dictionary 
+* Concatenate and display the output.
+### Input snapshot:
+[https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2inpt.png](Task Input Code)
+
+
