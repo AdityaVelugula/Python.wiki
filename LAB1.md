@@ -6,7 +6,7 @@
 * Aditya Velugula        - 28
 
 **Github**: https://github.com/AdityaVelugula/Python/tree/master/LAB1       
-**Video Link**:https://www.youtube.com/watch?v=3t7t1RJse0k
+**Video Link**:https://www.youtube.com/watch?v=eaHlpXUpvOM
 ## INTRODUCTION
 In this report we will apply some basic concepts of Python and machine learning algorithms to solve some problems.
 
