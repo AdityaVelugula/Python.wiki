@@ -105,4 +105,8 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 * .76 is the Naïve bayes score.
 
 ### Input Snapshot
-
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5inpt.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5inpt2.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5inpt3.png)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5opt.png)
