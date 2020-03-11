@@ -77,3 +77,19 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 ### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3output.png)
 
+### 4. Using Beautiful Soap, find  the comparison of the clustering algorithms (https://scikit-learn.org/stable/modules/clustering.html#clustering)
+
+* Retrieve the html from the link: https://scikit-learn.org/stable/modules/clustering.html#clustering
+* Imported all the libraries. 
+* Using the 'table' tag, retrieve all the table info 
+* Using 'thead' tag , retrive all the headings 
+* Finally, save the output in the .csv file.
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4inpt.png)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt.png)
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt2.png)
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt3.png)
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/4opt4.png)
+
