@@ -110,3 +110,59 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 ![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5inpt3.png)
 ### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/5opt.png)
+
+### 6.Using the elbow method, report the best K after applying K-means on the dataset
+
+* Inorder to find the quality wines, taken the winequality_white dataset: https://www.kaggle.com/maitree/wine-quality-selection#winequality-white.csv
+* Ensured to handle the null values. 
+* Identify the most connected highlights
+* Data is processed.
+* The number of clusters in the data set are 2 (used the elbow method)
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/6inpt.png)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/6opt.png)
+
+### 7.Tokenization, lemmatization of the words
+
+### Course of Action
+* The text record is read as input.
+* Using the tokenize() method ,the text is divided into tokens and saved it in .txt file.
+* Using the wordnetlemmatizer() function from natural language processing toolkit to split the words according to parts of speech and stored it in lemmatize txt file.
+* Performed trigram and split the sentences to the groups of 3 words and put away it in trigram text file.
+* Checked the frequency of trigrams and counted the occurrence, based on count we fetched the top 10 most repeated trigram.
+* We took the most repeated trigram and found its occurrence in each sentence by iterating through the sentence and Concatenated the outcome and showed it
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7inpt.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7inpt2.png)
+### Output snapshot
+### Input Text
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7opt.png)
+### Tokenize Text
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7opt2.png)
+### Trigram Text
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7opt3.png)
+### Top 10 Trigrams
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7opt4.png)
+### Concatenated Strings
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/7opt5.png)
+
+### 8.Create Multiple Regression by choosing a dataset of your choice. Evaluate the model using RMSE and R2
+
+### Course of Action
+* Heart dataset from Kaggle is taken as an input file.
+* Ensured to Handle the null values.
+* Be sure to remove the Missing values, So that you can get most relevant features.
+* The data information is preprocessed.
+* Now calculate the RMSE and R^2  scores on the preprocessed data
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/8inpt.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/8inpt2.png)
+### Output snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/8opt.png)
+
+
+
