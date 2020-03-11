@@ -1,4 +1,4 @@
-# Python and Machine Learning Programming
+# Python/DL Programming
 
 ## Team 5
 * Chakradhar Chinnam     - 03
