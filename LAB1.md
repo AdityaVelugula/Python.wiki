@@ -46,7 +46,7 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 * Concatenate and display the output.
 
 ### Input snapshot
-[https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2inpt.png](Task Input Code)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2inpt.png)
 ### Output snapshot
 ![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/2opt.png)
 
@@ -57,5 +57,13 @@ Example: Input: [1,2,2]Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 * Baggage class will act as the parent class for Fare class to calculate cost of ticket.
 * Cost is fixed if purchasing at counter and varies if buying it online using random function.
 * Using multiple inheritance concept ticket class will inherit properties of both Passenger and Fare class will calculate final cost for passenger's ticket.
+
+### Input Snapshot
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3inpt.png)
+![Task Input Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3inpt2.png)
+### Output Snapshot
+![Task Output Code](https://github.com/AdityaVelugula/Python/blob/master/LAB1/ScreenShots/3opt.png)
+
+### Library Management System
 
 
