@@ -10,3 +10,9 @@
 
 ### Accuracy before adding the Dense Layers
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/1.png)
+
+### Accuracy After adding the Dense Layers
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/2.png)
+
+### Clearly the Accuracy changes from .88 to .93
+
