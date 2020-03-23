@@ -4,7 +4,7 @@
 * Aditya Velugula        - 28
 
 **Github**: https://github.com/AdityaVelugula/Python/tree/master/ICP8      
-**Video Link**:https://www.youtube.com/watch?v=eaHlpXUpvOM
+**Video Link**:https://www.youtube.com/watch?v=5bBxAILCqDM&feature=youtu.be
 
 ## 1.Adding more Dense layers to the existing code and checking the changes in accuracy.
 
