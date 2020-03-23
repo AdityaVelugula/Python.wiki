@@ -11,12 +11,19 @@
 ### Accuracy before adding the Dense Layers
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/1.png)
 
-### Accuracy After adding the Dense Layers
+### Accuracy after adding the Dense Layers
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/2.png)
 
-### Clearly the Accuracy changes from .88 to .93
+### Clearly the accuracy changes from .88 to .93
 
 ## 2.SourceCode
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/3.png)
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/4.png)
+
+## 3.Normalize the data before and after feeding the data to the model.
+
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/5.png)
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/6.png)
+
+### Clearly the accuracy changes from .81 to .98
 
