@@ -33,3 +33,5 @@
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/8.png)
 ### Adagrad - Accuracy .96
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/7.png)
+
+                                               # Thank You
