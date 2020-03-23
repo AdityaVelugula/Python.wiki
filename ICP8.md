@@ -27,3 +27,9 @@
 
 ### Clearly the accuracy changes from .81 to .98
 
+## 4.Try different Optimizers (Adam and Adagrad)
+
+### Adam - Accuracy .95
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/8.png)
+### Adagrad - Accuracy .96
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP8/Pictures/7.png)
