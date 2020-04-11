@@ -28,4 +28,5 @@ Video Link:https://www.youtube.com/watch?v=04HPe3aZGE8&feature=youtu.be
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/10.png)
 ## Bonus Task 2:
 ### Plot loss and accuracy in Tensorboard
-
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/11.png)
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/12.png)
