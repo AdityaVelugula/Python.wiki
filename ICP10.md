@@ -23,7 +23,9 @@ Video Link:https://www.youtube.com/watch?v=04HPe3aZGE8&feature=youtu.be
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/7.png)
 ## Bonus Task 1:
 ### Predict over one sample of data and check what will be the prediction for that
-
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/8.png)
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/9.png)
+![](https://github.com/AdityaVelugula/Python/blob/master/ICP10/screenshots/10.png)
 ## Bonus Task 2:
 ### Plot loss and accuracy in Tensorboard
 
