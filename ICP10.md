@@ -4,7 +4,7 @@
 
 Github: https://github.com/AdityaVelugula/Python/wiki/ICP10
 
-Video Link:https://www.youtube.com/watch?v=04HPe3aZGE8&feature=youtu.be
+Video Link: https://www.loom.com/share/2cce55db167b485fac146ee7d54034a4
 
 ## Task 1:
 ### In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
