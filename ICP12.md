@@ -8,15 +8,15 @@ Video Link:
 
 ## Task 1:
 ### Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
-###Code
+### Code
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task1%20que%20(1).png)
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task1%20que%20(2).png)
-###Output
+### Output
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task1%20ans%20(1).png)
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task1%20ans%20(2).png)
 ## Task 2:
 ### Apply GridSearchCV on the source code provided in the class
-###Code
+### Code
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task2%20que%20(1).png)
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task2%20que%20(2).png)
 ![](https://github.com/AdityaVelugula/Python/blob/master/ICP12/Screenshots%20output/task2%20que%20(3).png)
