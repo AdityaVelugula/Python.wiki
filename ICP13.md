@@ -19,11 +19,11 @@ Visualize the input and reconstructed representation of the autoencoder using Ma
 
 
 ## Task 3:
-visualize the input, noisy input and reconstructed representation (denoised output)of the Denoising_Autoencoder using Matplotlib
+Visualize the input, noisy input and reconstructed representation (denoised output)of the Denoising_Autoencoder using Matplotlib
 
 
 
 
 
 ## Task 4:
-plot loss and accuracy using the history object
+Plot loss and accuracy using the history object
