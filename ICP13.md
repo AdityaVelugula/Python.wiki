@@ -4,7 +4,7 @@
 
 Github: https://github.com/AdityaVelugula/Python/wiki/ICP13
 
-Video Link: 
+Video Link: https://www.loom.com/share/08608dc2dcf44b4693dfce1a8c2a843d
 
 ### Lesson Overview: In this lesson, we have discussed types and applications of Autoencoder.
 
